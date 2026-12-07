@@ -18,8 +18,6 @@ levels per criterion from 0 to 100.
 │   ├── functions.R                 shared helpers
 │   ├── 00_build_consolidated.R     raw answer sheets -> data/
 │   ├── 01_descriptive_analysis.R   weights, option scores, figures, Supp. Table 2
-│   ├── 02_verify_consolidation.R   check of the original consolidation workbook
-│   └── 03_build_presets.R          example diagnostics -> shiny/
 ├── shiny/           interactive diagnostic comparison app
 └── outputs/         generated figures and tables (not tracked)
 ```
