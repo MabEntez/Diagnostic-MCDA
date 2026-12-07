@@ -1,0 +1,31 @@
+criterion,option,description
+Cost,1,Expensive tests and complex equipment required
+Cost,2,Expensive tests but no expensive equipment
+Cost,3,"Moderately expensive reagents, but no expensive equipment"
+Cost,4,"Cheap tests, no expensive equipment required"
+Cost,5,"Cheap tests, no/limited equipment required"
+Ease of Testing,1,Extensive training required/specialised equipment or facility required
+Ease of Testing,2,Training required/general equipment required
+Ease of Testing,3,No or little training required/general equipment required
+Ease of Testing,4,Training required /no additional equipment required
+Ease of Testing,5,No or little training required / no additional equipment required
+Speed/Timeliness,1,"Very time consuming, several pre-steps required, only one sample can be run at the same time. Results not in time for stopping repeat event/alleviating adverse events"
+Speed/Timeliness,2,Time consuming. Only singular samples can be run at the same time. Results in time for necessary actions to be taken
+Speed/Timeliness,3,"Very time consuming, several pre-steps required, multiple samples can be run at the same time. Results in time for necessary actions to be taken"
+Speed/Timeliness,4,"Moderate timeliness, multiple samples can be run at the same time. Sufficient time for ideal actions/measures to be taken"
+Speed/Timeliness,5,"Very quick (minutes), multiple samples can be run at the same time. Sufficient time for ideal actions/measures to be taken"
+Performance,1,No information on sensitivity and specificity
+Performance,2,Insufficient performance for the purpose
+Performance,3,"High sensitivity but low specificity/ High specificity but low sensitivity, causing challenges for the purpose"
+Performance,4,"High sensitivity but low specificity/ High specificity but low sensitivity, suitable for purpose"
+Performance,5,"High sensitivity and specificity, fit for purpose"
+Data Interpretation,1,Ambiguous interpretation that needs extensive background information for interpretation
+Data Interpretation,2,Non-numerical output that is hard to interpret and requires specialised training
+Data Interpretation,3,"Results can be interpreted with some level of training, or knowledge of specialist equipment"
+Data Interpretation,4,Qualitative visual read (e.g. +/- band on rapid test or colour scale. Can be interpreted by lay person
+Data Interpretation,5,Easy to read quantitative output (Clear distinction between positive and negative). Can be interpreted by lay person
+Generality,1,"Can be used at a single phase of infection, but requires further confirmatory testing"
+Generality,2,Can be used at a single phase of infection
+Generality,3,"Can be used at multiple stages of infection, in combination with other tests"
+Generality,4,Can be used at multiple stages of infection
+Generality,5,Can identify the pathogen at all stages of infection
